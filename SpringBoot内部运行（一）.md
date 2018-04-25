@@ -304,7 +304,9 @@ Password:
 <p>
     2、证书配置到cas.properties文件中，内容如下
 </p>
-<pre class="prism-highlight prism-language-bash">cas.server.name: https://cas.example.com:8443
+
+```
+cas.server.name: https://cas.example.com:8443
 cas.server.prefix: https://cas.example.com:8443/cas
 
 cas.adminPagesSecurity.ip=127\.0\.0\.1
@@ -315,7 +317,9 @@ logging.config: file:/etc/cas/config/log4j2.xml
 server.ssl.keyStore=file:/etc/cas/casServer.keystore
 server.ssl.keyStorePassword=changeit
 server.ssl.keyPassword=changeit
-server.ssl.key-alias=cas.server.com</pre>
+server.ssl.key-alias=cas.server.com
+```
+
 <table>
     <thead>
         <tr class="firstRow">
@@ -396,7 +400,7 @@ server.ssl.key-alias=cas.server.com</pre>
     2、比如将<code>fileName=&quot;${sys:cas.log.dir}/cas.log&quot;</code> 修改为<code>&nbsp;fileName=&quot;${sys:cas.log.dir}/logs/cas.log&quot;</code>
 </p>
 <h4>
-    4、权限<br/>
+    4、权限
 </h4>
 <p>
     MacOS系统中权限一般很重要，为了方便，我将&nbsp;cas-overlay-template-master 和 /ets/cas 两个目录设置成了当前用户完全控制，这样就不用频繁使用sudo命令了。
