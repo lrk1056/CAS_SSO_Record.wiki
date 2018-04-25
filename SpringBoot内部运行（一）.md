@@ -96,7 +96,7 @@
     将下载Overlay解压，默认配置就可以直接构筑能用的<code>war</code> 包，在Mac中使用<code> build.sh package</code>（这个 war 包可以直接放在配置好<code>https</code>的 <code>Tomcat 8+版本</code>中运行，下一篇文章介绍。）
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523862578197774.png" alt="WX20180416-150130@2x.png"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523862578197774.png" alt="WX20180416-150130@2x.png"/>
 </p>
 <h3>
     四、配置Hosts文件
@@ -290,10 +290,10 @@ Password:
     执行<code>chmod +x *.sh&nbsp;</code>或者执行<code>chmod 777 *.sh</code>
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523866186289013.png" style=""/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523866186289013.png" style=""/>
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523866186733478.png" style=""/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523866186733478.png" style=""/>
 </p>
 <h4>
     2、cas.properties文件
@@ -411,7 +411,7 @@ server.ssl.key-alias=cas.server.com</pre>
     最后的目录结构如图
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523865545481689.png" alt="WX20180416-155710@2x.png"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523865545481689.png" alt="WX20180416-155710@2x.png"/>
 </p>
 <h3>
     六、运行测试
@@ -420,13 +420,13 @@ server.ssl.key-alias=cas.server.com</pre>
     Idea工具中，Terminal窗口中，输入运行<code> build.sh run</code> 命令启动Cas
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523865855993591.png" alt="WX20180416-160228@2x.png"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523865855993591.png" alt="WX20180416-160228@2x.png"/>
 </p>
 <p>
     运行窗口会打印CAS、STOP等字样，这表示cas在运行检查机制，查看一些签名，jdbc链接等策略，没有的话自动生成，这是正常情况。如果这些我们都配置了，那么也就不会自动生成量
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523866148188763.png" alt="WX20180416-160644@2x.png"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523866148188763.png" alt="WX20180416-160644@2x.png"/>
 </p>
 <p>
     <strong><span style="color: #C00000;">访问地址：https://cas.server.com:8443/cas<br/></span></strong>
@@ -438,19 +438,19 @@ server.ssl.key-alias=cas.server.com</pre>
     目前的配置仅有这一个用户
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523865760684654.png" style="white-space: normal;"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523865760684654.png" style="white-space: normal;"/>
 </p>
 <p>
     登录成功页面
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523865760201398.png" style=""/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523865760201398.png" style=""/>
 </p>
 <p>
     登出页面
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523865760693567.png" style="white-space: normal;"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/1/201804161523865760693567.png" style="white-space: normal;"/>
 </p>
 <h3>
     七、常见问题
