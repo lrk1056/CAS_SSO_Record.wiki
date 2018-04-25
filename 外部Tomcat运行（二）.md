@@ -7,7 +7,7 @@
 <p>
     过程略。。。如果运行时出现权限问题，请参考下文链接
 </p>
-<pre class="prism-highlight prism-language-bash">➜  bin startup.sh 
+<pre class="prism-highlight prism-language-bash">➜  bin startup.sh
 zsh: permission denied: startup.sh</pre>
 <p>
     <a href="http://www.ibloger.net/article/2917.html" target="_blank" style="white-space: normal;">Mac下IntelliJ IDEA使用Tomcat报error=13, permission denied</a>
@@ -25,7 +25,7 @@ zsh: permission denied: startup.sh</pre>
     3、访问地址 <span style="color: #FF0000;"><strong>http://localhost:8080/cas&nbsp;</strong></span>正确情况下依然可以登录登出的
 </p>
 <p>
-    <img src="http://www.ibloger.net/zb_users/upload/2018/04/201804161523869160173801.png" alt="WX20180416-165456@2x.png"/>
+    <img src="https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/2/201804161523869160173801.png" alt="WX20180416-165456@2x.png"/>
 </p>
 <p>
     如果没有配置 https 安全域，会出现Non-secure Connection报警
