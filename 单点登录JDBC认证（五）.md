@@ -130,7 +130,9 @@ insert into sys_user values(&#39;5&#39;, &#39;boss&#39;,&#39;202cb962ac59075b964
 <p>
     2、增加如下配置
 </p>
-<pre class="prism-highlight prism-language-markdown">##
+
+```
+##
 # CAS Authentication Credentials
 #
 # cas.authn.accept.users=tingfeng::tingfeng
@@ -152,7 +154,9 @@ cas.authn.jdbc.query[0].password=casuser
 #默认加密策略，通过encodingAlgorithm来指定算法，默认NONE不加密
 cas.authn.jdbc.query[0].passwordEncoder.type=DEFAULT
 cas.authn.jdbc.query[0].passwordEncoder.characterEncoding=UTF-8
-cas.authn.jdbc.query[0].passwordEncoder.encodingAlgorithm=MD5</pre>
+cas.authn.jdbc.query[0].passwordEncoder.encodingAlgorithm=MD5
+```
+
 <p>
     除了上面常用的配置外，还有很多各种各样的参数配置，比如健康查询，线程池，加密策略等
 </p>
