@@ -176,7 +176,7 @@ Password:
 
 配置完成证书之后，访问浏览器查看证书如下图效果
 
-![image](/assets/images/certificate.png)
+![image](https://github.com/X-rapido/CAS_SSO_Record/blob/master/assets/images/certificate.png)
 
 
 
